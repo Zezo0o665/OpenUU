@@ -34,7 +34,7 @@ jobs:
           test -f apps/desktop/electron-builder.config.cjs
           echo "Desktop build files found"
 
-      - name: Build Hermes Desktop
+      - name: Build openuu
         run: |
           scripts/build-bundle.sh
 
